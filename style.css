@@ -1,0 +1,50 @@
+body {
+    background-color: #ffdeeb;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+h1 {
+    color: #e64980;
+}
+p{
+    color: #800080;
+    font-size: 20px;
+}
+.dream {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+.cute-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+ul {
+    padding: 0;
+    list-style-position: inside;
+}
+li {
+    background-color: white;
+    border: 2px solid #e64980;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 0px auto;
+    max-width: 200px;
+}
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    flex-start: center;
+    flex-end: center;
+    space-between: center;
+}
+.links {
+    justify-content: center;
+    display: flex;
+    gap: 30px;
+}
